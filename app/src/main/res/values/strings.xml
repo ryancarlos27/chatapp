@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChatApp</string>
+    <string name="login">Entrar</string>
+    <string name="register">Cadastrar</string>
+    <string name="email">E-mail</string>
+    <string name="password">Senha</string>
+    <string name="send">Enviar</string>
+    <string name="conversations">Conversas</string>
+    <string name="contacts">Contatos</string>
+    <string name="profile">Perfil</string>
+    <string name="new_message">Nova mensagem</string>
+    <string name="type_message">Digite uma mensagem…</string>
+    <string name="notification_channel_name">Mensagens</string>
+</resources>

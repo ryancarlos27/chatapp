@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/xml_file_paths.xml.flat",
+        "source": "com.chatapp-main-74:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/drawable_ic_notification.xml.flat",
+        "source": "com.chatapp-main-74:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.chatapp-debug-72:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.chatapp-main-74:/mipmap-xxhdpi/ic_launcher.xml"
+    }
+]

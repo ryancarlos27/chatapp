@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0077FF</color>
+    <string name="app_name">ChatApp</string>
+    <string name="contacts">Contatos</string>
+    <string name="conversations">Conversas</string>
+    <string name="default_web_client_id" translatable="false">144314775915-f4sh7eognd0f55som2tt1aj7kgtp6hur.apps.googleusercontent.com</string>
+    <string name="email">E-mail</string>
+    <string name="gcm_defaultSenderId" translatable="false">144314775915</string>
+    <string name="google_api_key" translatable="false">AIzaSyAYUtGWUNnTMpMfELnMz39Yl7O7MaxBZg8</string>
+    <string name="google_app_id" translatable="false">1:144314775915:android:4fc7b638d9eee867fbb42e</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAYUtGWUNnTMpMfELnMz39Yl7O7MaxBZg8</string>
+    <string name="google_storage_bucket" translatable="false">chatapp-1eaea.firebasestorage.app</string>
+    <string name="login">Entrar</string>
+    <string name="new_message">Nova mensagem</string>
+    <string name="notification_channel_name">Mensagens</string>
+    <string name="password">Senha</string>
+    <string name="profile">Perfil</string>
+    <string name="project_id" translatable="false">chatapp-1eaea</string>
+    <string name="register">Cadastrar</string>
+    <string name="send">Enviar</string>
+    <string name="type_message">Digite uma mensagem…</string>
+    <style name="Theme.ChatApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

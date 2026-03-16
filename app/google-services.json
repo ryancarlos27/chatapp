@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "144314775915",
+    "project_id": "chatapp-1eaea",
+    "storage_bucket": "chatapp-1eaea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144314775915:android:4fc7b638d9eee867fbb42e",
+        "android_client_info": {
+          "package_name": "com.chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "144314775915-jl68sqttbcn9ie5s7vb2qb1f0lv9kttb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.chatapp",
+            "certificate_hash": "bff0adfbe426b663899133821e13692098f16e7b"
+          }
+        },
+        {
+          "client_id": "144314775915-f4sh7eognd0f55som2tt1aj7kgtp6hur.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYUtGWUNnTMpMfELnMz39Yl7O7MaxBZg8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "144314775915-f4sh7eognd0f55som2tt1aj7kgtp6hur.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
