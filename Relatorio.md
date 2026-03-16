@@ -44,7 +44,7 @@ Seguimos o padrão modern Android de single-`Activity` + Compose Navigation, ond
 
 A divisão de tarefas foi planejada de forma a distribuir equitativamente a carga de trabalho entre os quatro membros, considerando a complexidade de cada módulo.
 
-### Nome1 — Autenticação e Perfil de Usuário (≈25% do projeto)
+### Ryan — Autenticação e Perfil de Usuário (≈25% do projeto)
 
 **Responsabilidades:**
 - `AuthRepository.kt` — login com e-mail/senha, Google Sign-In, cadastro, recuperação de senha
@@ -59,7 +59,7 @@ A divisão de tarefas foi planejada de forma a distribuir equitativamente a carg
 
 ---
 
-### Nome2 — Interface do Chat e Envio de Mídia (≈28% do projeto)
+### Pedro Henrique — Interface do Chat e Envio de Mídia (≈28% do projeto)
 
 **Responsabilidades:**
 - `ChatScreen.kt` — tela principal do chat (bolhas, input bar, attachment picker)
@@ -75,7 +75,7 @@ A divisão de tarefas foi planejada de forma a distribuir equitativamente a carg
 
 ---
 
-### Nome3 — Backend Firebase e Sincronização (≈25% do projeto)
+### Pedro Lucas — Backend Firebase e Sincronização (≈25% do projeto)
 
 **Responsabilidades:**
 - `ChatRepository.kt` — envio/recebimento de mensagens, criação de conversas, grupos, pin/unpin
@@ -90,7 +90,7 @@ A divisão de tarefas foi planejada de forma a distribuir equitativamente a carg
 
 ---
 
-### Nome4 — Notificações, Grupos e Sensores (≈22% do projeto)
+### Maurício — Notificações, Grupos e Sensores (≈22% do projeto)
 
 **Responsabilidades:**
 - `FCMService.kt` — serviço de push notifications com `FirebaseMessagingService`
@@ -149,14 +149,16 @@ O microfone é ativado pelo botão 🎤 na barra de input do chat. Ao tocar no b
 
 *(Esta seção deve ser preenchida pelo grupo com os nomes das ferramentas utilizadas, exemplos de prompts relevantes e uma avaliação geral da experiência.)*
 
-**Ferramentas utilizadas:** [preencher: Claude, ChatGPT, GitHub Copilot, etc.]
+**Ferramentas utilizadas:** Claude, ChatGPT, GitHub Copilot, Gemini, Firebase
 
 **Exemplos de prompts importantes:**
-- [preencher com exemplos reais utilizados durante o desenvolvimento]
+- Quais tecnologias são recomendadas para fazer uma aplicação com essas funcionalidades? 
+- Como faço para corrigir o seguinte erro que ocorreu durante o sync: java.lang.IllegalStateException: This method is forbidden on EDT..."
+- Me dê um passo a passo de toda a configuração que tenho que fazer no firebase para suprir as funcionalidades mencionadas acima
 
-**Avaliação geral do grupo:** [preencher com a opinião do grupo sobre a utilidade, limitações e cuidados necessários ao usar LLMs no desenvolvimento]
+**Avaliação geral do grupo:** As LLMs foram essenciais no desenvolvimento desse trabalho, a agilização e a facilidade no desenvolvimento foram excelentes, mesmo que fosse necessário ser bem metódico e preciso na criação dos prompts, o tempo gasto para dar bons comandos se sobressaiu no tempo que gastaríamos fazendo tudo manualmente. Algumas informações tiveram que ser corrigidas pois não estavam totalmente atualizadas, porém ao dar mais detalhes para a LLM, ela conseguiu se adaptar e corrigir suas sugestões de acordo com o momento atual.
 
 ---
 
-*Relatório preparado pelo Grupo X — Trabalho Prático 5*  
+*Relatório preparado pelo Grupo 14 — Trabalho Prático 5*  
 *UFU — Faculdade de Computação — março de 2026*
